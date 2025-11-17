@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emotions Wiki - Documentación</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎭 Emotions Wiki</h1>
+            <p class="subtitle">Documentación completa del sistema de registro emocional</p>
+        </header>
+
+        <nav>
+            <h2>📑 Índice de Contenidos</h2>
+            <div class="toc">
+                <a href="#instalacion" class="toc-item">Instalación del Programa</a>
+                <a href="#uso" class="toc-item">Uso del Programa</a>
+                <a href="#que-es" class="toc-item">¿Qué es una Emoción?</a>
+                <a href="#rueda" class="toc-item">Rueda de Emociones</a>
+                <a href="#primaria" class="toc-item">Emoción Primaria</a>
+                <a href="#secundaria" class="toc-item">Emoción Secundaria</a>
+                <a href="#terciaria" class="toc-item">Emoción Terciaria</a>
+                <a href="#streamlit" class="toc-item">Uso de Streamlit</a>
+                <a href="#tabla" class="toc-item">Tabla de Emociones</a>
+                <a href="#graficas" class="toc-item">Gráficas de Emociones</a>
+            </div>
+        </nav>
+
+        <section id="instalacion">
+            <h2>💾 Instalación del Programa</h2>
+            <div class="highlight">
+                <p>El programa viene en formato <strong>portable</strong>, lo que significa que no necesitas instalar nada en tu sistema. Simplemente ejecuta el archivo y comienza a usarlo.</p>
+            </div>
+            <p><strong>Pasos:</strong></p>
+            <ol>
+                <li>Descarga el archivo del programa</li>
+                <li>Ejecuta <code>Emotions.exe</code></li>
+                <li>¡Listo para usar!</li>
+            </ol>
+            <img src="img/imagen0.png" alt="Instalación del programa">
+        </section>
+
+        <section id="uso">
+            <h2>🎯 Uso del Programa</h2>
+            <p>Una vez ejecutado el programa, sigue estos pasos para registrar tus emociones:</p>
+            <ol>
+                <li>Selecciona la <strong>emoción primaria</strong> del primer combobox</li>
+                <li>Elige la <strong>emoción secundaria</strong> relacionada</li>
+                <li>Define la <strong>emoción terciaria</strong> específica</li>
+                <li>Haz clic en el botón <strong>Save</strong> para guardar el registro</li>
+            </ol>
+            <img src="img/imagen1.png" alt="Interface del programa">
+        </section>
+
+        <section id="rueda">
+            <h2>🎨 Rueda de Emociones</h2>
+            <p>La rueda de emociones es una herramienta visual que organiza las emociones desde las más básicas hasta las más complejas, ayudándote a identificar con precisión cómo te sientes.</p>
+            <img src="img/imagen2.png" alt="Rueda de emociones">
+        </section>
+
+        <section id="que-es">
+            <h2>🧠 ¿Qué es una Emoción?</h2>
+            <p>Las emociones son <strong>respuestas psicofisiológicas complejas</strong> que se desencadenan ante estímulos tanto internos como externos, y que afectan:</p>
+            <ul>
+                <li>La experiencia subjetiva</li>
+                <li>El comportamiento</li>
+                <li>El estado fisiológico de la persona</li>
+            </ul>
+            <img src="img/imagen3.png" alt="Concepto de emoción">
+        </section>
+
+        <section id="primaria">
+            <h2>🔴 Emoción Primaria</h2>
+            <div class="emotion-type">
+                <p><strong>Características:</strong> Emociones básicas, universales y automáticas que aparecen de manera inmediata ante un estímulo. Son compartidas por todas las culturas.</p>
+            </div>
+            <p><strong>Ejemplos principales:</strong></p>
+            <ul>
+                <li>😊 Alegría</li>
+                <li>😢 Tristeza</li>
+                <li>😠 Enojo / Ira</li>
+                <li>😨 Miedo</li>
+                <li>😲 Sorpresa</li>
+                <li>🤢 Asco</li>
+            </ul>
+            <p>Estas emociones son rápidas, intensas y están ligadas a la supervivencia.</p>
+        </section>
+
+        <section id="secundaria">
+            <h2>🟡 Emoción Secundaria</h2>
+            <div class="emotion-type">
+                <p>Las emociones secundarias <strong>no aparecen de manera automática</strong>, sino que se desarrollan a partir de un proceso de interpretación o reflexión sobre lo que estamos viviendo.</p>
+            </div>
+            <p>Son emociones más elaboradas, influenciadas por:</p>
+            <ul>
+                <li>La cultura</li>
+                <li>La educación</li>
+                <li>La personalidad</li>
+            </ul>
+            <p>Suelen aparecer después de una emoción primaria.</p>
+        </section>
+
+        <section id="terciaria">
+            <h2>🟢 Emoción Terciaria</h2>
+            <div class="emotion-type">
+                <p>Son emociones <strong>muy específicas y matizadas</strong> que surgen cuando una persona combina y procesa varias emociones secundarias junto con factores personales.</p>
+            </div>
+            <p>Factores que influyen:</p>
+            <ul>
+                <li>Recuerdos</li>
+                <li>Creencias</li>
+                <li>Historia emocional</li>
+                <li>Contexto social</li>
+            </ul>
+            <p>Son las emociones más profundas, complejas y diferenciadas, reflejando cómo cada individuo vive y entiende sus propias experiencias.</p>
+        </section>
+
+        <section id="streamlit">
+            <h2>📊 Uso de Streamlit</h2>
+            <p>Como la página de Streamlit aún no está hosteada, debe ejecutarse directamente desde el código fuente.</p>
+            
+            <p><strong>Pasos para ejecutar:</strong></p>
+            
+            <div class="code-block">
+                # 1. Activar el entorno virtual de Python<br>
+                venv\scripts\activate<br><br>
+                # 2. Ejecutar Streamlit<br>
+                streamlit run nombre_del_archivo.py
+            </div>
+            
+            <img src="img/Ide1.png" alt="Terminal con comandos">
+            <img src="img/Ide2.png" alt="Streamlit ejecutándose">
+        </section>
+
+        <section id="tabla">
+            <h2>📋 Tabla de Emociones</h2>
+            <p>Una vez abierto Streamlit, verás tu <strong>historial de emociones en formato tabla</strong>.</p>
+            <p>La tabla muestra:</p>
+            <ul>
+                <li>Orden cronológico de las emociones registradas</li>
+                <li>Fecha y hora de cada registro</li>
+                <li>Clasificación completa (primaria, secundaria, terciaria)</li>
+            </ul>
+            <img src="img/streamlit1.png" alt="Tabla de emociones en Streamlit">
+        </section>
+
+        <section id="graficas">
+            <h2>📈 Gráficas de Emociones</h2>
+            <p>Streamlit genera automáticamente <strong>visualizaciones gráficas</strong> de tus datos emocionales.</p>
+            <p><strong>Información mostrada:</strong></p>
+            <ul>
+                <li>Emociones con mayor predominancia</li>
+                <li>Recuento de frecuencia de cada emoción</li>
+                <li>Tendencias emocionales a lo largo del tiempo</li>
+            </ul>
+            <img src="img/streamlit2.png" alt="Gráficas de emociones en Streamlit">
+        </section>
+
+        <section id="bibliografia">
+            <h2>📚 Bibliografía</h2>
+            <div class="reference">
+                <p>Hurtado, M. (2025, abril 9). <em>Qué son las emociones: Definición y Significado Básico</em>. AGS Psicólogos Madrid. <a href="https://www.ags-psicologosmadrid.com/ansiedad/que-son-las-emociones/" target="_blank" rel="noopener noreferrer">https://www.ags-psicologosmadrid.com/ansiedad/que-son-las-emociones/</a></p>
+            </div>
+            <div class="reference">
+                <p>Jódar, P. O. (2024, junio 17). <em>Emociones primarias y secundarias, ¿qué y cuáles son?</em> Canal Educación y Sociedad. <a href="https://www.inesem.es/revistadigital/educacion-sociedad/emociones-primarias-y-secundarias" target="_blank" rel="noopener noreferrer">https://www.inesem.es/revistadigital/educacion-sociedad/emociones-primarias-y-secundarias</a></p>
+            </div>
+            <div class="reference">
+                <p>Mateu-Mollá, J. (2019, octubre 16). <em>La rueda de las emociones de Robert Plutchik: ¿qué es y qué muestra?</em> pymOrganization. <a href="https://psicologiaymente.com/psicologia/rueda-emociones-robert-plutchik" target="_blank" rel="noopener noreferrer">https://psicologiaymente.com/psicologia/rueda-emociones-robert-plutchik</a></p>
+            </div>
+            <div class="reference">
+                <p>Wikipedia contributors. (s/f). <em>Emoción</em>. Wikipedia, The Free Encyclopedia. <a href="https://es.wikipedia.org/w/index.php?title=Emoci%C3%B3n&oldid=167871697" target="_blank" rel="noopener noreferrer">https://es.wikipedia.org/w/index.php?title=Emoci%C3%B3n&oldid=167871697</a></p>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
